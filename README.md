@@ -18,6 +18,11 @@
   <img src="https://img.shields.io/badge/Ottoman_Turkish-ع-A0423C?style=flat-square" alt="Ottoman Turkish">
 </p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/mustafa-bilgin1457/"><img src="https://img.shields.io/badge/LinkedIn-mustafa--bilgin1457-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://orcid.org/0000-0001-7577-5191"><img src="https://img.shields.io/badge/ORCID-0000--0001--7577--5191-A6CE39?style=flat-square&logo=orcid&logoColor=white" alt="ORCID"></a>
+</p>
+
 ---
 
 ### 𓇳 Ancient Languages & Philology
