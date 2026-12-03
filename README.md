@@ -5,33 +5,28 @@
 </picture>
 
 <p align="center">
-  <b>Bridging ancient languages and academic research with software.</b><br>
-  <sub>Building macOS tools, keyboard layouts, and academic writing workflows for ancient languages &amp; philology.</sub>
+  <img src="https://img.shields.io/badge/Egyptology-𓂀-A68246?style=flat-square&labelColor=2B2926" alt="Egyptology">
+  <img src="https://img.shields.io/badge/Hittitology-𒀭-855B3B?style=flat-square&labelColor=2B2926" alt="Hittitology">
+  <img src="https://img.shields.io/badge/Old_Persian-𐎠-6B5578?style=flat-square&labelColor=2B2926" alt="Old Persian">
+  <img src="https://img.shields.io/badge/Old_Turkic-𐰀-3D6A7A?style=flat-square&labelColor=2B2926" alt="Old Turkic">
+  <img src="https://img.shields.io/badge/Coptic-ⲁ-4B7055?style=flat-square&labelColor=2B2926" alt="Coptic">
+  <img src="https://img.shields.io/badge/Ottoman_Turkish-ع-8E4942?style=flat-square&labelColor=2B2926" alt="Ottoman Turkish">
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Egyptology-𓂀-C9A24A?style=flat-square" alt="Egyptology">
-  <img src="https://img.shields.io/badge/Hittitology-𒀭-8C5A2B?style=flat-square" alt="Hittitology">
-  <img src="https://img.shields.io/badge/Old_Persian-𐎠-6E4B8B?style=flat-square" alt="Old Persian">
-  <img src="https://img.shields.io/badge/Old_Turkic-𐰀-2F6F8F?style=flat-square" alt="Old Turkic">
-  <img src="https://img.shields.io/badge/Coptic-ⲁ-3F7D4E?style=flat-square" alt="Coptic">
-  <img src="https://img.shields.io/badge/Ottoman_Turkish-ع-A0423C?style=flat-square" alt="Ottoman Turkish">
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/mustafa-bilgin1457/"><img src="https://img.shields.io/badge/LinkedIn-mustafa--bilgin1457-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://orcid.org/0000-0001-7577-5191"><img src="https://img.shields.io/badge/ORCID-0000--0001--7577--5191-A6CE39?style=flat-square&logo=orcid&logoColor=white" alt="ORCID"></a>
+  <a href="https://www.linkedin.com/in/mustafa-bilgin1457/"><img src="https://img.shields.io/badge/LinkedIn-mustafa--bilgin1457-3B5F82?style=flat-square&labelColor=2B2926&logo=linkedin&logoColor=EDE7DC" alt="LinkedIn"></a>
+  <a href="https://orcid.org/0000-0001-7577-5191"><img src="https://img.shields.io/badge/ORCID-0000--0001--7577--5191-6D7F4A?style=flat-square&labelColor=2B2926&logo=orcid&logoColor=EDE7DC" alt="ORCID"></a>
 </p>
 
 ---
 
-### 𓇳 Ancient Languages & Philology
+### Ancient Languages &amp; Philology
 
 <table>
 <tr>
 <td width="55%" valign="top">
 
-**[HieroDictMacOS](https://github.com/mnkhprre/HieroDictMacOS)** &nbsp;<img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white" alt="Swift" align="right">
+**[HieroDictMacOS](https://github.com/mnkhprre/HieroDictMacOS)** &nbsp;<img src="https://img.shields.io/badge/Swift-A8543E?style=flat-square&logo=swift&logoColor=EDE7DC" alt="Swift" align="right">
 
 Native macOS port of the Android *HieroDict* Middle Egyptian dictionary — reverse-engineered and rebuilt for desktop philology.
 
@@ -43,7 +38,7 @@ Native macOS port of the Android *HieroDict* Middle Egyptian dictionary — reve
 **Vocabulary &amp; Texts**
 
 - **[anki-ancient-languages-pack](https://github.com/mnkhprre/anki-ancient-languages-pack)** — Anki flashcard decks for ancient-language vocabulary.
-- **[coptic](https://github.com/mnkhprre/coptic)** — * (ongoing) The Tale of Two Brothers* rendered into Coptic.
+- **[coptic](https://github.com/mnkhprre/coptic)** — *(ongoing)* *The Tale of Two Brothers* rendered into Coptic.
 
 <sub>`ancient-languages` `anki` `coptic`</sub>
 
@@ -53,9 +48,9 @@ Native macOS port of the Android *HieroDict* Middle Egyptian dictionary — reve
 
 ---
 
-### ⌨️ Historical Keyboards & Transliteration
+### Historical Keyboards &amp; Transliteration
 
-**[historical-keyboards-layouts](https://github.com/mnkhprre/historical-keyboards-layouts)** &nbsp;<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" align="right">
+**[historical-keyboards-layouts](https://github.com/mnkhprre/historical-keyboards-layouts)** &nbsp;<img src="https://img.shields.io/badge/Python-446A87?style=flat-square&logo=python&logoColor=EDE7DC" alt="Python" align="right">
 
 Unified macOS keyboard layouts (built with Ukelele &amp; Python) for typing historical scripts and scholarly transliteration: **Old Turkic**, **Old Persian**, **Ottoman**, **Bronze Age transliteration**, **Nesili**, and **Morse**.
 
@@ -78,13 +73,13 @@ Unified macOS keyboard layouts (built with Ukelele &amp; Python) for typing hist
 
 ---
 
-### 📜 Academic Writing, Citation & Knowledge Management
+### Academic Writing, Citation &amp; Knowledge Management
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-**[iu_sbe_typst](https://github.com/mnkhprre/iu_sbe_typst)** &nbsp;<img src="https://img.shields.io/badge/Typst-239DAD?style=flat-square&logo=typst&logoColor=white" alt="Typst" align="right">
+**[iu_sbe_typst](https://github.com/mnkhprre/iu_sbe_typst)** &nbsp;<img src="https://img.shields.io/badge/Typst-3D7A82?style=flat-square&logo=typst&logoColor=EDE7DC" alt="Typst" align="right">
 
 Typst thesis template tailored to Istanbul University SBE guidelines, including transliteration helpers for Egyptology and Hittitology.
 
@@ -93,7 +88,7 @@ Typst thesis template tailored to Istanbul University SBE guidelines, including 
 </td>
 <td width="50%" valign="top">
 
-**[zotero-better-notes](https://github.com/mnkhprre/zotero-better-notes)** &nbsp;<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" align="right">
+**[zotero-better-notes](https://github.com/mnkhprre/zotero-better-notes)** &nbsp;<img src="https://img.shields.io/badge/TypeScript-3E678F?style=flat-square&logo=typescript&logoColor=EDE7DC" alt="TypeScript" align="right">
 
 Fork of Better Notes for Zotero 8/9/10 combining upstream v3.3.3 with the 0.8.8 Main Note workflow and a Turkish UI.
 
@@ -104,7 +99,7 @@ Fork of Better Notes for Zotero 8/9/10 combining upstream v3.3.3 with the 0.8.8 
 <tr>
 <td width="50%" valign="top">
 
-**[styles](https://github.com/mnkhprre/styles)** &nbsp;<img src="https://img.shields.io/badge/Ruby-CC342D?style=flat-square&logo=ruby&logoColor=white" alt="Ruby" align="right">
+**[styles](https://github.com/mnkhprre/styles)** &nbsp;<img src="https://img.shields.io/badge/Ruby-8E4540?style=flat-square&logo=ruby&logoColor=EDE7DC" alt="Ruby" align="right">
 
 Fork of the official Citation Style Language (CSL) repository for academic citation styles.
 
@@ -113,7 +108,7 @@ Fork of the official Citation Style Language (CSL) repository for academic citat
 </td>
 <td width="50%" valign="top">
 
-**[pdfcraft](https://github.com/mnkhprre/pdfcraft)** &nbsp;<img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" align="right">
+**[pdfcraft](https://github.com/mnkhprre/pdfcraft)** &nbsp;<img src="https://img.shields.io/badge/Rust-4A4742?style=flat-square&logo=rust&logoColor=EDE7DC" alt="Rust" align="right">
 
 Fork of PdfCraft — an open-source PDF reader and editor written from scratch in pure Rust.
 
@@ -126,18 +121,18 @@ Fork of PdfCraft — an open-source PDF reader and editor written from scratch i
 ---
 
 <details>
-<summary><b>🛠️ Stack &amp; Research Tools</b></summary>
+<summary><b>Stack &amp; Research Tools</b></summary>
 <br>
 
-![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Typst](https://img.shields.io/badge/Typst-239DAD?style=flat-square&logo=typst&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
-![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=flat-square&logo=ruby&logoColor=white)
-![Zotero](https://img.shields.io/badge/Zotero-CC2936?style=flat-square&logo=zotero&logoColor=white)
-![Anki](https://img.shields.io/badge/Anki-235390?style=flat-square&logo=anki&logoColor=white)
-![macOS](https://img.shields.io/badge/macOS-000000?style=flat-square&logo=apple&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-A8543E?style=flat-square&logo=swift&logoColor=EDE7DC)
+![Python](https://img.shields.io/badge/Python-446A87?style=flat-square&logo=python&logoColor=EDE7DC)
+![Typst](https://img.shields.io/badge/Typst-3D7A82?style=flat-square&logo=typst&logoColor=EDE7DC)
+![TypeScript](https://img.shields.io/badge/TypeScript-3E678F?style=flat-square&logo=typescript&logoColor=EDE7DC)
+![Rust](https://img.shields.io/badge/Rust-4A4742?style=flat-square&logo=rust&logoColor=EDE7DC)
+![Ruby](https://img.shields.io/badge/Ruby-8E4540?style=flat-square&logo=ruby&logoColor=EDE7DC)
+![Zotero](https://img.shields.io/badge/Zotero-8E4942?style=flat-square&logo=zotero&logoColor=EDE7DC)
+![Anki](https://img.shields.io/badge/Anki-3B5F82?style=flat-square&logo=anki&logoColor=EDE7DC)
+![macOS](https://img.shields.io/badge/macOS-3A3834?style=flat-square&logo=apple&logoColor=EDE7DC)
 
 </details>
 
