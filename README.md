@@ -43,7 +43,7 @@ Native macOS port of the Android *HieroDict* Middle Egyptian dictionary — reve
 **Vocabulary &amp; Texts**
 
 - **[anki-ancient-languages-pack](https://github.com/mnkhprre/anki-ancient-languages-pack)** — Anki flashcard decks for ancient-language vocabulary.
-- **[coptic](https://github.com/mnkhprre/coptic)** — *The Tale of Two Brothers* rendered into Coptic.
+- **[coptic](https://github.com/mnkhprre/coptic)** — * (ongoing) The Tale of Two Brothers* rendered into Coptic.
 
 <sub>`ancient-languages` `anki` `coptic`</sub>
 
