@@ -5,13 +5,13 @@
 </picture>
 
 <p align="center">
-  <b>Antik dilleri yazılımla buluşturuyorum.</b><br>
-  <sub>I build digital tools for reading, typing and writing about ancient languages — hieroglyphs, cuneiform, runiform and Ottoman script.</sub>
+  <b>Bridging ancient languages and academic research with software.</b><br>
+  <sub>Building macOS tools, keyboard layouts, and academic writing workflows for ancient languages &amp; philology.</sub>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Middle_Egyptian-𓂀-C9A24A?style=flat-square" alt="Middle Egyptian">
-  <img src="https://img.shields.io/badge/Hittite-𒀭-8C5A2B?style=flat-square" alt="Hittite">
+  <img src="https://img.shields.io/badge/Egyptology-𓂀-C9A24A?style=flat-square" alt="Egyptology">
+  <img src="https://img.shields.io/badge/Hittitology-𒀭-8C5A2B?style=flat-square" alt="Hittitology">
   <img src="https://img.shields.io/badge/Old_Persian-𐎠-6E4B8B?style=flat-square" alt="Old Persian">
   <img src="https://img.shields.io/badge/Old_Turkic-𐰀-2F6F8F?style=flat-square" alt="Old Turkic">
   <img src="https://img.shields.io/badge/Coptic-ⲁ-3F7D4E?style=flat-square" alt="Coptic">
@@ -20,63 +20,116 @@
 
 ---
 
-### 𓇳 Ancient Egypt in code
+### 𓇳 Ancient Languages & Philology
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="55%" valign="top">
 
 **[HieroDictMacOS](https://github.com/mnkhprre/HieroDictMacOS)** &nbsp;<img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white" alt="Swift" align="right">
 
-Native SwiftUI port of the *HieroDict* Middle Egyptian dictionary. 43 532 entries, 1 071 Gardiner signs, 2 081 royal cartouches, an MdC quadrat composer and phonetic flash cards, all offline.
+Native macOS port of the Android *HieroDict* Middle Egyptian dictionary — reverse-engineered and rebuilt for desktop philology.
 
-<sub>`ancient-egypt` `hieroglyphic` `dictionary` `macos-app`</sub>
+<sub>`ancient-egypt` `ancient-languages` `hieroglyphic` `dictionary` `macos-app` `port`</sub>
 
 </td>
-<td width="50%" valign="top">
+<td width="45%" valign="top">
 
-**reCIVIL** &nbsp;<sub><i>(soon)</i></sub> &nbsp;<img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" alt="C" align="right">
+**Vocabulary &amp; Texts**
 
-Reverse-engineering and modernising *CIVIL*, the classic DOS converter between the ancient Egyptian civil calendar and modern dates.
+- **[anki-ancient-languages-pack](https://github.com/mnkhprre/anki-ancient-languages-pack)** — Anki flashcard decks for ancient-language vocabulary.
+- **[coptic](https://github.com/mnkhprre/coptic)** — *The Tale of Two Brothers* rendered into Coptic.
 
-<sub>`chronology` `calendar` `philology` `dos`</sub>
+<sub>`ancient-languages` `anki` `coptic`</sub>
 
 </td>
 </tr>
 </table>
 
-### ⌨️ Keyboards for dead (and living) scripts
+---
 
-**[historical-keyboards-layouts](https://github.com/mnkhprre/historical-keyboards-layouts)**: one home for my macOS layouts, built with Ukelele.
+### ⌨️ Historical Keyboards & Transliteration
 
-| Layout | Script | Repo |
+**[historical-keyboards-layouts](https://github.com/mnkhprre/historical-keyboards-layouts)** &nbsp;<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" align="right">
+
+Unified macOS keyboard layouts (built with Ukelele &amp; Python) for typing historical scripts and scholarly transliteration: **Old Turkic**, **Old Persian**, **Ottoman**, **Bronze Age transliteration**, **Nesili**, and **Morse**.
+
+<sub>`keyboard-layout` `transliteration` `ancient-languages` `hittite` `old-persian` `old-turkic` `ottoman-turkish` `ukelele` `macos`</sub>
+
+<details>
+<summary>Archived single-layout repositories &amp; layout forks</summary>
+<br>
+
+| Repository | Scope | Status |
 |---|---|---|
-| Old Turkic | 𐱅𐰇𐰼𐰰 Orkhon runes | [old-turkic-keyboard](https://github.com/mnkhprre/old-turkic-keyboard) |
-| Old Persian | 𐎠𐎼𐎹 cuneiform | [Old-Persian-Keyboard-for-macOS](https://github.com/mnkhprre/Old-Persian-Keyboard-for-macOS) |
-| Ottoman (Latin-based) | عثمانلیجه transliteration layer | [osmanlica-klavye](https://github.com/mnkhprre/osmanlica-klavye) |
-| Nesili (Hittite) | 𒉈𒅆𒇷 icon add-on | [nesili-icns](https://github.com/mnkhprre/nesili-icns) |
-| Morse | ·−·· Turkish Q based | [morse_keyboard](https://github.com/mnkhprre/morse_keyboard) |
+| [old-turkic-keyboard](https://github.com/mnkhprre/old-turkic-keyboard) | 𐱅𐰇𐰼𐰰 Orkhon runes layout | Archived → merged into `historical-keyboards-layouts` |
+| [Old-Persian-Keyboard-for-macOS](https://github.com/mnkhprre/Old-Persian-Keyboard-for-macOS) | 𐎠𐎼𐎹 Old Persian cuneiform layout | Archived → merged into `historical-keyboards-layouts` |
+| [osmanlica-klavye](https://github.com/mnkhprre/osmanlica-klavye) | Latin-based Ottoman Turkish macOS layout | Archived → merged into `historical-keyboards-layouts` |
+| [nesili-icns](https://github.com/mnkhprre/nesili-icns) | 𒉈𒅆𒇷 Icon add-on for Hethiterport's Nesili keyboard | Archived → merged into `historical-keyboards-layouts` |
+| [morse_keyboard](https://github.com/mnkhprre/morse_keyboard) | Turkish Q-based Morse code keyboard | Archived → merged into `historical-keyboards-layouts` |
+| [turkishy](https://github.com/mnkhprre/turkishy) | Turkish Q keyboard layout clone for MacBooks with tweaks | Fork |
 
-<sub>`keyboard-layout` `transliteration` `hittite` `old-persian` `old-turkic` `ottoman-turkish` `macos`</sub>
+</details>
 
-### 📜 Academic writing & research tools
+---
 
-- **[iu_sbe_typst](https://github.com/mnkhprre/iu_sbe_typst)**: a [Typst](https://typst.app) thesis template following the İstanbul Üniversitesi SBE guidelines, with ready-made transliteration blocks for Egyptology and Hittitology. ([PDF preview](https://github.com/mnkhprre/iu_sbe_typst/blob/main/main.pdf))
-- **[zotero-better-notes](https://github.com/mnkhprre/zotero-better-notes)**: a fork of Better Notes for Zotero 8–10 with the Main Note workflow and a Turkish UI.
-- **[anki-ancient-languages-pack](https://github.com/mnkhprre/anki-ancient-languages-pack)**: Anki decks for ancient-language vocabulary.
-- **[coptic](https://github.com/mnkhprre/coptic)**: *The Tale of Two Brothers*, rendered into Coptic.
+### 📜 Academic Writing, Citation & Knowledge Management
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**[iu_sbe_typst](https://github.com/mnkhprre/iu_sbe_typst)** &nbsp;<img src="https://img.shields.io/badge/Typst-239DAD?style=flat-square&logo=typst&logoColor=white" alt="Typst" align="right">
+
+Typst thesis template tailored to Istanbul University SBE guidelines, including transliteration helpers for Egyptology and Hittitology.
+
+<sub>`academic-writing` `typst` `thesis-template` `egyptology` `hittitology` `transliteration` `turkish-thesis`</sub>
+
+</td>
+<td width="50%" valign="top">
+
+**[zotero-better-notes](https://github.com/mnkhprre/zotero-better-notes)** &nbsp;<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" align="right">
+
+Fork of Better Notes for Zotero 8/9/10 combining upstream v3.3.3 with the 0.8.8 Main Note workflow and a Turkish UI.
+
+<sub>`zotero` `zotero-plugin` `knowledge-management` `markdown` `notes`</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**[styles](https://github.com/mnkhprre/styles)** &nbsp;<img src="https://img.shields.io/badge/Ruby-CC342D?style=flat-square&logo=ruby&logoColor=white" alt="Ruby" align="right">
+
+Fork of the official Citation Style Language (CSL) repository for academic citation styles.
+
+<sub>`csl` `citation-styles` `academic-writing`</sub>
+
+</td>
+<td width="50%" valign="top">
+
+**[pdfcraft](https://github.com/mnkhprre/pdfcraft)** &nbsp;<img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" align="right">
+
+Fork of PdfCraft — an open-source PDF reader and editor written from scratch in pure Rust.
+
+<sub>`pdf` `rust` `reading` `editing`</sub>
+
+</td>
+</tr>
+</table>
 
 ---
 
 <details>
-<summary><b>🛠️ Tools I work with</b></summary>
+<summary><b>🛠️ Stack &amp; Research Tools</b></summary>
 <br>
 
 ![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Typst](https://img.shields.io/badge/Typst-239DAD?style=flat-square&logo=typst&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=flat-square&logo=ruby&logoColor=white)
 ![Zotero](https://img.shields.io/badge/Zotero-CC2936?style=flat-square&logo=zotero&logoColor=white)
 ![Anki](https://img.shields.io/badge/Anki-235390?style=flat-square&logo=anki&logoColor=white)
 ![macOS](https://img.shields.io/badge/macOS-000000?style=flat-square&logo=apple&logoColor=white)
