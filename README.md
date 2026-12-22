@@ -35,6 +35,17 @@ Native macOS port of the Android *HieroDict* Middle Egyptian dictionary — reve
 </td>
 <td width="45%" valign="top">
 
+**[Rsesh](https://github.com/mnkhprre/Rsesh)** &nbsp;<img src="https://img.shields.io/badge/Rust-4A4742?style=flat-square&logo=rust&logoColor=EDE7DC" alt="Rust" align="right">
+
+Unofficial Rust port of JSesh, the Egyptian hieroglyphic editor, for macOS and Windows — saves `.gly` files byte for byte like JSesh 7.11.
+
+<sub>`egyptology` `hieroglyphs` `jsesh` `manuel-de-codage` `rust` `tauri`</sub>
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
 **Vocabulary &amp; Texts**
 
 - **[anki-ancient-languages-pack](https://github.com/mnkhprre/anki-ancient-languages-pack)** — Anki flashcard decks for ancient-language vocabulary.
